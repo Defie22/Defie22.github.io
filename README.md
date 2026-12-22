@@ -6,7 +6,7 @@ Neobsahuje žádné soukromé údaje ani hesla.
 
 Každá stránka má vlastní podsložku:
 
-- `zalohy-rclone/` - zásady soukromí OAuth klienta „Zálohy VM - rclone offsite Agent Core“
+- `zalohy-rclone/` - zásady soukromí OAuth klienta „Zálohy VM - rclone“
   (souvisí s repozitářem Defie22/zalohy).
 
 Nová stránka = nová podsložka s `index.html` a odkaz v kořenovém `index.html`.
